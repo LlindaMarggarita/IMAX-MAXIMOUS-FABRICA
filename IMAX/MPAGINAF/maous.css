@@ -1,0 +1,223 @@
+
+.main-nav  {
+    height: 2px; /* Ajusta según sea necesario */
+    width: 2px;/* Ajusta según sea necesario */
+    margin-right: 7px;/* Espacio entre el texto y la flecha */
+    margin-left: 7px; /* Espacio entre el texto y la flecha */
+    vertical-align: middle;/* Alinea verticalmente con el texto */
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 0 2px; /* Espacio interno */
+    display: flex; /* Usa flexbox para alinear los elementos */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    letter-spacing: 0.05em; /* Espaciado entre letras para mayor claridad */
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para los enlaces*/
+    font-size: 0.001em; /* Tamaño de fuente ligeramente más grande */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */  
+    width: 10%;/* Asegura que ocupe todo el ancho disponible */
+    transition: transform 0.3s ease; /* Para una rotación suave de la flecha */
+    box-sizing: border-box; /* Incluye padding y border en el ancho/alto total */
+    transition: background-color 0.3s ease; /* Transición suave para el fondo */
+    border-top: 3px solid #007bff; /* Línea azul en la parte superior del dropdown */
+    border-bottom: 1px solid #ddd; /* Línea de separación en la parte inferior */
+}
+
+.main-nav :hover{ 
+    color: #87CEEB;
+    background-color: rgba(135, 206, 235, 0.2); /* Fondo azul claro semitransparente al pasar el cursor */
+    transform: scale(4.05); /* Efecto de zoom al pasar el cursor */
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.25); /* Sombra más pronunciada al pasar el cursor */
+}
+
+
+.main-nav ul {
+    list-style: none; /* Elimina los puntos de la lista */
+    display: flex; /* Usa flexbox para alinear los elementos */
+    flex-wrap: nowrap; /* Evita que los elementos se envuelvan */
+    justify-content: space-between; /* Espacio entre los elementos */
+    align-items: center; /* Centra verticalmente los ítems */
+    background-color: #fff; /* Fondo blanco para el menú */
+    border-bottom: 3px solid #ddd; /* Línea de separación */
+    list-style: none; /* Elimina los puntos de la lista */
+    padding: 0;/* Elimina el padding por defecto */
+    margin: 0;/* Elimina el margen por defecto */
+    left: 0; /* Alinea el menú a la izquierda */
+    position: relative;/* Necesario para el posicionamiento del submenú */
+    display: flex;/* Alinea los elementos horizontal*/
+    justify-content: flex-start;/* Alinea los elementos al inicio */
+    justify-content: flex-start; /* Alinea el texto a la izquierda */
+    top: 10%; /* For first level submenu */
+    background-color: #fff;
+    border: 3px solid #ddd;
+    min-width: 20px;
+    z-index: 10;
+    flex-direction: column; /* Stacks submenu items vertically */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.main-nav li {
+    position: relative; /* Importante para el posicionamiento absoluto de los submenús */
+    display: inline-block; /* Para que los ítems del menú principal estén en línea */
+}
+
+.main-nav ul li .has-submenu > .submenu {
+    position: absolute; /* Necesario para el posicionamiento del submenú *//* Asegura que el submenú se posicione correctamente */ 
+    top: 10%; /* Justo debajo del padre */
+    left: 0; /* Alineado a la izquierda del padre */
+    background-color: #fff; /* Fondo blanco para el submenú */
+    border: 1px solid #ddd; /* Borde del submenú */
+}
+
+.main-nav ul li {
+    text-align: center; /* Centra el icono del header dentro de cada elemento */
+    position: relative; /* Necesario para el posicionamiento del submenú *//*si quito este queda el login debajode todo*/
+    margin-right: 2px; /* Espacio entre los elementos del menú */  
+    margin-left: 2px; /* Espacio entre los elementos del menú */
+    margin-top: 1px; /* Espacio entre los elementos del menú */
+    display: block; /* Usa (flexbox) para alinear los elementos */
+    flex-direction: column; /* Alinea los elementos verticalmente */
+    align-items: center; /* Centra los elementos horizontalmente */
+    justify-content: center; /* Centra los elementos verticalmente */
+    padding: 10px 15px; /* Espacio interno para los elementos del menú */
+    cursor: pointer; /* Cambia el cursor al pasar por encima */
+    transition: background-color 0.3s ease; /* Transición suave para el fondo */
+    border-bottom: 3px solid transparent; /* Borde transparente inicial para la línea */ /* Asegura que el submenú se posicione correctamente */
+    box-sizing: border-box; /* Incluye padding y border en el ancho/alto total */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    font-size: 1.2rem; /* Tamaño de fuente para los elementos del menú */
+    color: #333; /* Color del texto */
+}
+
+.main-nav ul li a {
+    align-items: center;
+    font-size: 1.2rem;
+    text-decoration: flex; /* Usa flex para el propio enlace para alinear el contenido (texto + flecha) */
+    color: #333;
+    align-items: center;
+    font-weight: bold;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;/* (flex)Para alinear icono/texto/flecha */
+    position: relative; /* Necesario para el posicionamiento del submenú */
+    border-bottom: 3px solid transparent; /* Borde transparente inicial para la línea */
+    transition: all 0.3s ease; /* Transición suave para los cambios de color */
+    white-space: nowrap; /* Evita que el texto se divida en varias líneas */
+}
+.main-nav ul li a .arrow {
+    margin-right: auto; /*(margin-left) Empuja la flecha a la derecha */
+    font-size: 0.8em; /* Tamaño de la flecha */
+    color: #00bcd4; /* Color turquesa/cian para la flecha */
+    transition: transform 0.3s ease; /* Para una rotación suave de la flecha */
+}
+.main-nav ul li a:hover {
+    background-color: #f0f0f0;
+    color: #007bff;
+}
+.main-nav ul li a .arrow {
+    margin-left: auto; /* Empuja la flecha a la derecha */
+    font-size: 0.9em; /* Tamaño de la flecha */
+    color: #00bcd4; /* Color turquesa/cian para la flecha */
+    transition: transform 0.3s ease; /* Para una rotación suave de la flecha */
+}
+/* Posicionamiento del primer nivel de submenú (ej: Aprobación) */
+.main-nav ul li.has-submenu > .submenu {
+    top: 10%; /* Justo debajo del padre */
+    left: 0; /* Alineado a la izquierda del padre */
+}
+/* Submenús de segundo y niveles más profundos */
+.main-nav ul .submenu .submenu {
+    top: 0; /* Alinea con el elemento padre */
+    left: 10%; /* (revisar right)Posiciona a la derecha del elemento padre */
+}
+
+/* Show submenu on hover/active */
+.main-nav ul li.active > .submenu,
+.main-nav ul li:hover > .submenu {
+    display: flex; /* Use flex to maintain vertical stacking */
+}
+
+
+/* Estilo para los enlaces del submenú */
+.main-nav ul .submenu li a {
+    font-size: 1.3rem; /* Tamaño de fuente para submenús, más pequeño que el principal */
+    padding: 8px 15px 8px 25px; /* Se agregó padding izquierdo para la sangría de la línea azul */
+    color: var(--text-color);
+    border-bottom: none; /* Sin línea en los elementos del submenú */
+    font-weight: normal; /* Peso de fuente normal para los elementos del submenú */
+    transition: background-color 0.2s ease, color 0.2s ease;
+    display: flex; /* Asegura que la flecha se alinee */
+    align-items: center;
+    white-space: nowrap; /* Evita el salto de línea en los submenús */
+}
+
+.main-nav ul .submenu li a:hover {
+    background-color: var(--hover-bg-color); /* Cambio de fondo al pasar el ratón */
+    color: var(--hover-text-color); /* Cambio de color de texto al pasar el ratón */
+}
+
+/* Estilo específico para la línea del elemento de menú principal activo/al pasar el ratón */
+.main-nav ul li.active > a{
+    color: var(--hover-text-color);
+    background-color: var(--hover-bg-color);
+    border-bottom-color: var(--turquesa); /* Línea turquesa al pasar el ratón/activo */
+}
+.main-nav ul li:hover > a {
+    color: var(--hover-text-color);
+    background-color: var(--hover-bg-color);
+    border-bottom-color: var(--turquesa); /* Línea turquesa al pasar el ratón/activo */
+}
+
+/* Color de línea predeterminado cuando no se pasa el ratón/no está activo */
+.main-nav ul li:not(.active):not(:hover) > a {
+    border-bottom-color: var( #ADD8E6); /* Línea azul claro cuando no está activo/pasando el ratón */
+}
+/* Rotar flecha hacia abajo cuando el elemento está activo */
+.main-nav ul li.active > .nav-linksF .arrow {
+    transform: rotate(90deg); /* Rota la flecha hacia la derecha para indicar submenú abierto */
+}
+
+/* Submenu styling */
+/* Ocultar los submenús por defecto */
+.submenu {
+    justify-content: flex-start; /* Alinea el texto a la izquierda */
+    display: none; /* Oculta el submenú por defecto */
+    position: absolute;
+    top: 10%;/* Ajusta esto para que aparezca "un poco más encima" */
+    left: 0;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    min-width: 20px;/* Ancho mínimo del submenú */
+    max-height: 40px; /* Altura máxima del submenú */
+    z-index: 10; /* Asegura que el submenú esté por encima de otros elementos */
+    padding: 10px 0; /* Espacio interno del submenú */
+    flex-direction: unset; /* Asegura que los submenús se alineen verticalmente(columna) */
+    list-style: none; /* Elimina los puntos de la lista */
+    box-sizing: border-box; /* Incluye padding y border en el ancho/alto total */
+    overflow-y: auto; /* Permite el desplazamiento vertical si el contenido es demasiado grande */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Sombra para el submenú */
+    border-radius: 4px; /* Bordes redondeados para el submenú   */
+    margin-top: 5px; /* Espacio entre el elemento padre y el submenú */
+    margin-left: 0; /* Alinea el submenú a la izquierda del elemento padre */
+    margin-right: 0; /* Alinea el submenú a la derecha del elemento padre */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Estilo para los elementos del submenu */
+.submenu li a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.submenu li a:hover {
+    background-color: #ddd;
+}
+
+/* Clase para mostrar el submenu (añadida por JavaScript) */
+.submenu.show {
+    display: block;
+}
+

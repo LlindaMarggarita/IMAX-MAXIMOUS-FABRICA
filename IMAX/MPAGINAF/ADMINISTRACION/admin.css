@@ -1,0 +1,1345 @@
+body {
+    scroll-behavior: smooth;
+    font-family: sans-serif; /* Fuente moderna y legible */
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Fondo claro y fresco */
+    color: #333; /* Texto principal oscuro */
+}
+
+.hero {
+    background-image: url('https://via.placeholder.com/1500x800');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+  }    
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+    background-color: #fff;
+    padding: 0.5em 0.5em;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: fixed; /* Barra de navegación fija en la parte superior */
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100; /* Asegura que esté por encima de otros elementos */
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1em;
+}
+.nav-left {
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse; /* Alinea los botones a la derecha */
+    flex: 0.5; /* Ocupa menos espacio que el centro y la derecha */
+    justify-content: flex-start; /* Alinea los botones a la derecha */
+    gap: 0.5em; /* Espacio entre los botones */
+    margin-left: 0.1em; /* Espacio a la izquierda de los botones */
+    padding: 1em 2.5em; /* Espacio interno para los botones */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 10px 33px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.5s ease; /* Transición suave al cambiar el fondo */
+    position: relative; /* Necesario para el posicionamiento de los botones */
+    z-index: 1; /* Asegura que los botones estén por encima de otros elementos */
+    margin-right: 4em; /* Espacio a la derecha de los botones */
+    padding: 0.2em; /* Espacio interno para los botones */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 10px 33px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.5s ease; /* Transición suave al cambiar el fondo */
+    position: relative; /* Necesario para el posicionamiento de los botones */
+    z-index: 1; /* Asegura que los botones estén por encima de otros elementos */
+    margin-left: 10px; /* Espacio a la izquierda de los botones */
+    padding: 0.2em; /* Espacio interno para los botones */
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    flex-direction:row-reverse; /* Alinea los botones a la derecha */
+    flex: 0.5; /* Ocupa menos espacio que el centro y la derecha */
+    justify-content: flex-start; /* Alinea los botones a la derecha */
+    gap: 0.5em; /* Espacio entre los botones */
+    padding: 1em -4.5em; /* Espacio interno para los botones */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 100px 83px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.5s ease; /* Transición suave al cambiar el fondo */
+    position: relative; /* Necesario para el posicionamiento de los botones */
+    z-index: 1; /* Asegura que los botones estén por encima de otros elementos */
+    margin-left: -0.2px; /* Espacio a la izquierda de los botones */
+    margin-right: 0.5em; /* Espacio a la derecha de los botones */
+    padding: 0.2em; /* Espacio interno para los botones */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 10px 33px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.5s ease; /* Transición suave al cambiar el fondo */
+    position: relative; /* Necesario para el posicionamiento de los botones */
+    z-index: 1; /* Asegura que los botones estén por encima de otros elementos */
+    margin-left: 0.5em; /* Espacio a la izquierda de los botones */
+    padding: 0.2em; /* Espacio interno para los botones */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 10px 33px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.5s ease; /* Transición suave al cambiar el fondo */
+    position: relative; /* Necesario para el posicionamiento de los botones */
+    z-index: 10; /* Asegura que los botones estén por encima de otros elementos */
+}
+nav .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5em; /* Espacio entre el logo y el texto */
+}
+.logo-text {
+    font-size: 1.2em;
+    color: #287be9;
+    font-weight: bold;
+    white-space: nowrap;
+    text-decoration: none; /* Elimina el subrayado del enlace */
+    transition: color 0.3s ease; /* Transición suave para el color */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para el texto del logo */
+    font-size: 1.5em; /* Tamaño de fuente del texto del logo */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    letter-spacing: 0.05em; /* Espaciado entre letras para mayor claridad */
+    padding: 0.8em 1.5em; /* Espacio interno para el texto del logo */
+    border-radius: 8px; /* Bordes redondeados para el texto del logo */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: color 0.3s ease, background-color 0.3s ease; /* Transición suave al cambiar el color y fondo */
+    display: flex; /* Asegura que el texto del logo se comporte como un elemento flexible */
+    flex-direction: row; /* Alinea el texto del logo en fila */
+    align-items: center; /* Centra el texto del logo verticalmente */
+    justify-content: center; /* Centra el texto del logo horizontalmente */
+    position: relative; /* Necesario para el posicionamiento del texto del logo */
+    z-index: 1; /* Asegura que el texto del logo esté por encima de otros elementos */
+    margin-left: 0.2em; /* Espacio a la izquierda del texto del logo */
+    margin-right: 0.2em; /* Espacio a la derecha del texto del logo */
+    padding: 0.2em; /* Espacio interno para el texto del logo */
+    gap: 0.2em; /* Espacio entre el texto del logo y el icono */
+}
+.logo-text:hover {
+    color: #87CEEB; /* Cambia el color al pasar el cursor */
+    text-decoration: none; /* Elimina el subrayado al pasar el cursor */
+}
+nav .logo img {
+    height: 4.4em; /* Altura del logo */  
+    filter: sepia(0.5%) hue-rotate(10deg) saturate(130%) brightness(100%); /* Ajusta los valores para el tono exacto */
+    transition: filter 0.3s ease; /* Transición suave para el filtro */
+    cursor: pointer; /* Cambia el cursor al pasar sobre el logo */
+    display: block; /* Asegura que el logo sea un bloque */
+    width: auto; /* Permite que el logo mantenga su proporción */
+    max-height: 3.4em; /* Limita la altura máxima del logo */
+    max-width: 100%; /* Asegura que el logo no exceda el ancho del contenedor */
+    object-fit: contain; /* Mantiene la proporción del logo */
+    align-items: center; /* Alinea el logo verticalmente */
+    display: flex; /* Asegura que el logo se comporte como un elemento flexible */
+    gap: 0.5em; /* Espacio entre los botones */
+    flex-direction: row; /* Alinea los botones en fila */
+    position: relative; /* Necesario para el posicionamiento de los botones */  
+    z-index: 200; /* Asegura que los botones estén por encima de otros elementos */
+    margin-left: 0.5em; /* Espacio a la izquierda del logo */
+    margin-right: 0.5em; /* Espacio a la derecha del logo */
+    padding: 0.5em; /* Espacio interno para el logo */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: transform 0.3s ease; /* Transición suave al hacer hover */
+}
+/* Efecto de hover para el logo */ 
+.mini-logo {
+    height: 3.4em;
+    filter: sepia(0.5%) hue-rotate(10deg) saturate(130%) brightness(100%); /* Ajusta los valores para el tono exacto */
+    transition: filter 0.3s ease; /* Transición suave para el filtro */
+    cursor: pointer; /* Cambia el cursor al pasar sobre el logo */
+    display: block; /* Asegura que el logo sea un bloque */
+    height: 4.4em; /* Altura del logo */
+    width: auto; /* Permite que el logo mantenga su proporción */
+    max-height: 3.5em; /* Limita la altura máxima del logo */
+    max-width: 200%; /* Asegura que el logo no exceda el ancho del contenedor */
+    object-fit: contain; /* Mantiene la proporción del logo */
+    align-items: center; /* Alinea el logo verticalmente */
+    display: flex; /* Asegura que el logo se comporte como un elemento flexible */
+    gap: 0.2em; /* Espacio entre los botones */
+    flex-direction: row; /* Alinea los botones en fila */
+    position: relative; /* Necesario para el posicionamiento de los botones */  
+    z-index: 400; /* Asegura que los botones estén por encima de otros elementos */
+    padding: 0.5em; /* Espacio interno para los botones */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: transform 0.3s ease; /* Transición suave al hacer hover */
+}
+
+/* Efecto de hover para el logo */
+.mini-logo:hover {
+    filter: sepia(0.5%) hue-rotate(10deg) saturate(150%) brightness(98%); /* Aumenta el brillo al hacer hover */
+    transform: scale(4.05); /* Efecto de zoom al pasar el cursor */
+}
+/* Estilos para el logo pequeño en la barra de navegación */
+nav .mini-logo {
+    height: 4em; /* Tamaño pequeño del logo */
+    width: auto; /* Mantiene la proporción del logo */
+    margin-right: 0.4em; /* Espacio a la derecha del logo */
+    filter: sepia(0.5%) hue-rotate(10deg) saturate(190%) brightness(100%); /* Filtro de color azul claro */
+}
+
+.nav-center {
+    display: flex;
+    flex: 1; /* Ocupa más espacio que la izquierda y derecha */
+    justify-content: center; /* Centra los botones en el medio */
+    align-items: center;
+    gap: 0.2em; /* Espacio entre los botones */
+    flex-direction: row; /* Alinea los botones en fila */
+    position: relative; /* Necesario para el posicionamiento de los botones */  
+    z-index: 1; /* Asegura que los botones estén por encima de otros elementos */
+    margin-left: 0.5em; /* Espacio a la izquierda de los botones */
+    margin-right: 0.5em; /* Espacio a la derecha de los botones */
+    padding: 0.5em; /* Espacio interno para los botones */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.3s ease; /* Transición suave al cambiar el fondo */  
+}
+
+.nav-link {
+    display: flex;
+    gap: 0.2em; /* Espacio entre los enlaces */
+    flex-direction: column;
+    align-items: center;
+    background: none;
+    border: none;
+    color: #333;
+    padding: 0.4em;
+    cursor: pointer;
+    font-size: 0;
+    transition: color 0.3s ease;
+    min-width: 70px;/* Ancho mínimo para los enlaces */
+    min-height: 50px; /* Altura mínima para los enlaces */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    text-align: center; /* Centra el texto de los enlaces */
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para los enlaces */
+    font-size: 1.1em; /* Tamaño de fuente ligeramente más grande */
+    color: #333; /* Color del texto de los enlaces */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    letter-spacing: 0.05em; /* Espaciado entre letras para mayor claridad */
+    padding: 0.5em 1em; /* Espacio interno para los enlaces */
+    border-radius: 5px; /* Bordes redondeados para los enlaces */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: color 0.3s ease, background-color 0.3s ease; /* Transición suave al cambiar el color y fondo */
+    display: flex; /* Asegura que los enlaces se comporten como elementos flexibles */
+    flex-direction: column; /* Alinea los enlaces en columna */
+    align-items: center; /* Centra los enlaces horizontalmente */
+    justify-content: center; /* Centra los enlaces verticalmente */
+    position: relative; /* Necesario para el posicionamiento de los enlaces */
+    z-index: 1; /* Asegura que los enlaces estén por encima de otros elementos */
+    margin: 0em 0em; /* Espacio a la izquierda y derecha de los enlaces */
+    padding: 0.5em 0.5em; /* Espacio interno para los enlaces */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Transición suave al cambiar el color y fondo */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para los enlaces */
+    font-size: 1em; /* Tamaño de fuente ligeramente más grande */
+    color: #333; /* Color del texto de los enlaces */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+}
+.nav-link:hover {
+    color: #87CEEB;
+    background-color: rgba(135, 206, 235, 0.2); /* Fondo azul claro semitransparente al pasar el cursor */
+    transform: scale(1.05); /* Efecto de zoom al pasar el cursor */
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada al pasar el cursor */
+}
+
+.nav-centerMax {
+    display: flex;/* Asegura que los botones se comporten como elementos flexibles */
+    flex: 0; /* Ocupa más espacio que la izquierda y derecha */
+    justify-content: center; /* Centra los botones en el medio */
+    align-items: center;
+    gap: 0.15px; /* Espacio entre los botones */
+    flex-direction: row; /* Alinea los botones en fila */
+    position: relative; /* Necesario para el posicionamiento de los botones */  
+    z-index: 1; /* Asegura que los botones estén por encima de otros elementos */
+    margin-left: 0.2em; /* Espacio a la izquierda de los botones */
+    margin-right: 0.2em; /* Espacio a la derecha de los botones */
+    padding: 10em; /* Espacio interno para los botones */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.3s ease; /* Transición suave al cambiar el fondo */  
+}
+
+.nav-linksMax {
+    display: flex;
+    gap: 0.2em; /* Espacio entre los enlaces */
+    flex-direction: column;
+    align-items: center;
+    background: none;
+    border: none;
+    color: #333;
+    padding: 0.4em;
+    cursor: pointer;
+    font-size: 0;
+    transition: color 0.3s ease;
+    min-width: 70px;/* Ancho mínimo para los enlaces */
+    min-height: 50px; /* Altura mínima para los enlaces */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    text-align: center; /* Centra el texto de los enlaces */
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para los enlaces */
+    font-size: 1.1em; /* Tamaño de fuente ligeramente más grande */
+    color: #333; /* Color del texto de los enlaces */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    letter-spacing: 0.05em; /* Espaciado entre letras para mayor claridad */
+    padding: 0.5em em; /* Espacio interno para los enlaces */
+    border-radius: 5px; /* Bordes redondeados para los enlaces */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: color 0.3s ease, background-color 0.3s ease; /* Transición suave al cambiar el color y fondo */
+    display: flex; /* Asegura que los enlaces se comporten como elementos flexibles */
+    flex-direction: column; /* Alinea los enlaces en columna */
+    align-items: center; /* Centra los enlaces horizontalmente */
+    justify-content: center; /* Centra los enlaces verticalmente */
+    position: relative; /* Necesario para el posicionamiento de los enlaces */
+    z-index: 1; /* Asegura que los enlaces estén por encima de otros elementos */
+    margin: 0em 0em; /* Espacio a la izquierda y derecha de los enlaces */
+    padding: 0.5em 0.5em; /* Espacio interno para los enlaces */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Transición suave al cambiar el color y fondo */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para los enlaces */
+    font-size: 1em; /* Tamaño de fuente ligeramente más grande */
+    color: #333; /* Color del texto de los enlaces */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+}
+.nav-linksMax:hover {
+    color: #87CEEB;
+    background-color: rgba(135, 206, 235, 0.2); /* Fondo azul claro semitransparente al pasar el cursor */
+    transform: scale(1.05); /* Efecto de zoom al pasar el cursor */
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada al pasar el cursor */
+}
+
+
+/* Para todos los iconos con la clase .nav-icon */
+.nav-icon {
+    height: 34px;/* Relativo al tamaño de la fuente del elemento padre */
+    width: 34px;/* Mantiene la proporción */
+    margin-bottom: 0.2em;
+}
+.nav-icon img {
+    width: 100%;
+    height: auto;   /* Mantiene la proporción de la imagen */
+    border-radius: 50%; /* Hace que la imagen sea circular */
+    display: block; /* Asegura que la imagen ocupe todo el espacio del contenedor */
+}
+
+.nav-icon:hover {   
+    color: #87CEEB; /* Cambia el color al pasar el cursor */
+    transform: scale(1.05); /* Efecto de zoom al pasar el cursor */
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada al pasar el cursor */
+}
+/* se agrega por maxfabrica */
+.nav-icon-max {
+    height: 44px; /* Relativo al tamaño de la fuente del elemento padre */
+    width: 44px; /* Mantiene la proporción */
+    margin-bottom: 0.2em;
+    align-content: center; /* Alinea el corazón al centro */
+    color: #87CEEB; /* Color del icono */
+    font-size: 1.5em; /* Tamaño del icono */
+}
+.nav-icon-max img {
+    width: 100%;
+    height: auto;   /* Mantiene la proporción de la imagen */
+    border-radius: 50%; /* Hace que la imagen sea circular */
+    display: block; /* Asegura que la imagen ocupe todo el espacio del contenedor */
+    color: #333; /* Color del icono */
+    font-size: 1.5em; /* Tamaño del icono */    
+}
+
+/* Right Navigation Buttons */
+.nav-left {
+    display: flex;
+    gap: 0.1em; /* Espacio entre los enlaces */
+    flex-direction: column;
+    align-items: center;
+    background: none;
+    border: none;
+    color: #333;
+    padding: 0.4em;
+    cursor: pointer;
+    font-size: 1em;
+    transition: color 0.3s ease;
+    min-width: 80px;
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    text-align: center; /* Centra el texto de los enlaces */
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para los enlaces */
+    display: flex;
+    align-items: center; /* Centra los enlaces horizontalmente */
+    justify-content: flex-start; /* Alinea los elementos a la izquierda */
+    flex: 1; /* Ocupa el espacio restante */
+    gap: 0.5em; /* Espacio entre los botones */
+    align-items: center; /* Centra verticalmente los elementos */
+    position: relative; /* Necesario para el posicionamiento de los botones */
+    z-index: 1; /* Asegura que los botones estén por encima de otros elementos */
+    margin-left: 0.5em; /* Espacio a la izquierda de los botones */
+    padding: 0.2em; /* Espacio interno para los botones */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 10px 33px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.5s ease; /* Transición suave al cambiar el fondo */
+    margin-right: 0.5em; /* Espacio a la derecha de los botones */
+    padding: 0.2em; /* Espacio interno para los botones */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 10px 33px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.5s ease; /* Transición suave al cambiar el fondo */
+    position: relative; /* Necesario para el posicionamiento de los botones */
+    z-index: 1; /* Asegura que los botones estén por encima de otros elementos */
+    margin-left: 0.5em; /* Espacio a la izquierda de los botones */
+    padding: 0.2em; /* Espacio interno para los botones */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border-radius: 8px; /* Bordes redondeados para el fondo */
+    box-shadow: 0 10px 33px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: background-color 0.5s ease; /* Transición suave al cambiar el fondo */
+    position: relative; /* Necesario para el posicionamiento de los botones */
+    z-index: 1; /* Asegura que los botones estén por encima de otros elementos */
+    margin-right: 0.5em; /* Espacio a la derecha de los botones */
+}
+.nav-left:hover {
+    align-items: center; /* Centra los enlaces horizontalmente */
+    color: #87CEEB;/* Cambia el color al pasar el cursor */
+    background-color: rgba(135, 206, 235, 0.2); /* Fondo azul claro semitransparente al pasar el cursor */
+    transform: scale(1.5); /* Efecto de zoom al pasar el cursor */
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada al pasar el cursor */
+}
+.nav-center, .nav-right,.nav-left{
+    display: flex;
+    align-items: center;
+}
+.nav-left button, .nav-center button {
+    display: flex;
+    align-items: center; /* Centra verticalmente los elementos */
+    justify-content: center; /* Centra horizontalmente los elementos */
+    background: none; /* Sin fondo */
+    border: none; /* Sin borde */
+    color: #333; /* Color del texto de los botones */
+    padding: 0.5em 1em; /* Espacio interno de los botones */
+    cursor: pointer; /* Cambia el cursor al pasar por encima */
+    font-size: 1em; /* Tamaño del texto de los botones */
+    transition: color 0.3s ease, background-color 0.3s ease; /* Transición suave al cambiar el color y fondo */
+}
+.nav-center button {
+    font-size: 1.5em; /* Tamaño del texto de los botones */
+    color: #333; /* Color del texto de los botones */
+    padding: 0.5em 0.5em; /* Espacio interno de los botones */
+    border: none; /* Sin borde */
+    background-color: transparent; /* Fondo transparente */
+    cursor: pointer; /* Cambia el cursor al pasar por encima */
+}
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.title {
+  font-size: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 40px; /* Espacio reducido entre botones */
+}
+
+.right-buttons {
+  margin-left: auto; /* Para alinear a la izquierda */
+}
+
+.image-container {
+  margin-top: 10px;
+  width: 120%; /* Imagen más grande */
+}
+
+.nav-right span {
+    font-size: 2.1em; /* Tamaño del texto de titulo MAXIMOUS-fabrica */
+    color: #287be9; /* Color del texto de titulo MAXIMOUS-fabrica  */
+}
+.nav-right img {
+    height: 50px; /* Tamaño del icono de titulo MAXIMOUS-fabrica  */
+    margin-left: 0.2em; /* Espacio entre el texto y el icono */
+}
+.nav-left button, .nav-center button, .nav-right span, .nav-right img {
+    display: flex;
+    align-items: center; /* Centra verticalmente los elementos */
+}
+.nav-left, .nav-center, .nav-right {
+    display: flex;
+    align-items: center; /* Centra verticalmente los elementos */
+}
+
+.nav-left, .nav-center, .nav-right {
+    flex: 1; /* Cada sección ocupa el mismo espacio */
+}
+
+.nav-left button, .nav-center button, .nav-right span, .nav-right img {
+    margin: 0 0.3em;
+}
+
+.nav-left button, .nav-center button {
+    background: none;
+    border: none;
+    color: #333;
+    padding: 0.5em 1em;
+    cursor: pointer;
+    font-size: 1em;
+    transition: color 0.3s ease;
+}
+
+.nav-left button:hover, .nav-center button:hover,
+.nav-left button.active, .nav-center button.active {
+    color: #87CEEB; /* Azul claro al pasar el cursor o al estar activo */
+}
+
+/* O para iconos dentro de botones específicos */
+.nav-center{
+    display: flex;
+    align-items: center;
+}
+
+.nav-center button .nav-icon {
+    margin: 0 0.5em;
+    height: 1.2em;
+    width: auto;
+}
+
+.nav-right span {
+    margin-left: 0.5em; /* Add spacing between login/inicio */
+}
+
+.nav-left span, .nav-left img {
+    margin-right: 0.5em;  /* Add spacing between logo elements */
+}
+.login-btn, .signup-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: none;
+    border: none;
+    color: #333;
+    padding: 0.5em;
+    cursor: pointer;
+    font-size: 1em;
+    transition: color 0.3s ease;
+    min-width: 80px;
+}
+
+.login-btn:hover, .signup-btn:hover {
+    color: #87CEEB;
+}
+
+/* Estilos para el carrusel de héroe */
+#hero {
+    position: relative;
+    height: 440px; /* Altura inicial del carrusel */
+    overflow: hidden;
+    margin-top: 120px; /* Espacio para la barra de navegación fija */
+}
+.hero-carousel {
+    position: relative;
+    width: 100%;
+    height: 500px; /* Altura del carrusel */
+    overflow: hidden;
+}
+
+.carousel-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.carousel-item.active {
+    opacity: 1;
+}
+
+.hero-text {
+    background-color: rgba(0, 0, 0, 0.4); /* Fondo semitransparente para el texto */
+    padding: 1em;
+    border-radius: 5px;
+}
+
+h1{
+    font-weight: bold;
+}
+
+.span {
+    font-weight: bold;
+    color: #87CEEB; /* Azul claro para el texto destacado */
+    padding: 1em;
+}
+
+.hero-carousel, .our-services, .about-us, .boutiques-section, .administracion-max-section
+.contact-us,.service-highlight, .service-text, .services-grid, .about-use 
+ .administracion-max-list{
+    padding: 2em;
+    max-width: 1200px;
+    margin: 2em auto;
+    font-size: 1.2em; /* Aumenta el tamaño de la fuente (puedes ajustar el valor) */
+    text-align: center; /* Centra el texto horizontalmente */
+    margin-bottom: 0.1em; /* Añade un espacio debajo del título para separarlo del contenido */
+    color: #0f0f0f; /* O el color azul claro que prefieras para los títulos */
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Administracion Section */
+.administracion-max-section {
+    background-color: #f9f9f9;
+    padding: 2em 1em;
+    text-align: center; /* Centra el texto horizontalmente */
+    max-width: 1200px;
+    margin: 2em auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    font-size: 1.2em; /* Aumenta el tamaño de la fuente (puedes ajustar el valor) */
+    color: #0f0f0f; /* O el color azul claro que prefieras para los títulos */          
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 0.4em; /* Añade un espacio debajo del título para separarlo del contenido */    
+}
+
+
+.administracion-max-section h1 {
+    font-size: 2.5rem;
+    color: #0d0d0e;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    justify-content: center;
+    text-align: center; /* Centra el título horizontalmente */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para el título */
+}
+.administracion-max-section h2 {
+    font-size: 3rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-style: italic;
+}
+.administracion-max-section h3 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-style: italic;
+}
+.administracion-max-section p {
+    justify-content: center;
+    text-align: center; /* Centra el título horizontalmente */
+    /*text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para el título */
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+}
+.administracion-max-list {
+    display: flex;
+    justify-content: center;
+     text-align: center; /* Centra el título horizontalmente */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para el título */
+    flex-wrap: wrap;
+    gap: 1em; /* Espacio entre los botones */
+    margin-top: 2em;
+    padding-bottom: 1em;
+}
+.administracion-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f0f8ff;
+    border: none;
+    padding: 1em;
+    border-radius: 8px;
+    cursor: pointer;
+    min-width: 150px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    flex: 1 1 calc(33.333% - 2em); /* Ocupa aproximadamente un tercio del espacio, restando el gap */
+    max-width: calc(33.333% - 2em); /* Asegura que no se estiren más de un tercio */
+}
+
+.administracion-button:hover {
+    transform: scale(1.2);/* Ajustado para que el hover no sea tan grande */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.administracion-button img {
+    max-width: 100px;
+    margin-bottom: 1em;
+    border-radius: 5px;
+}
+.administracion-button h3 {
+    font-size: 2.2em;
+    color: #0a296b;
+    margin-bottom: 0.5em;
+}
+
+.service-highlight img {
+    width: 200px;
+    max-width: 400px;
+    border-radius: 8px;
+    margin-bottom: 1.5em;
+    margin-right: 1.5em;
+}
+.service-highlight h1 {
+    font-size: 3em;
+    margin-bottom: 0.5em;
+    color: #0f0f0f;
+   /* color: #287be9;*/
+}
+.service-highlight h2 {
+    font-size: 1.8em;
+    margin: 0.5em 0;
+    color: #333;
+}
+
+.service-highlight h3 {
+    text-align: center; /* Centra el texto horizontalmente */
+    font-size: 1.8em;
+    margin: 0.5em 0;
+    color: #333;
+}
+/* Ajuste específico para el texto con tilde */
+.service-highlight p {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+.services-grid-max-section {
+    background-color: #f9f9f9;
+    padding: 2em 1em;
+    text-align: center; /* Centra el texto horizontalmente */
+    max-width: 1200px;
+    margin: 2em auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    font-size: 1.2em; /* Aumenta el tamaño de la fuente (puedes ajustar el valor) */
+    color: #0f0f0f; /* O el color azul claro que prefieras para los títulos */          
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 0.4em; /* Añade un espacio debajo del título para separarlo del contenido */    
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5em;
+    text-align: center;
+    margin-top: 2em;
+}
+
+.service-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #e0f7fa; /* Fondo azul claro suave */
+    border: none;
+    padding: 1.8em;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.service-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.service-button img {
+    max-width: 80px;
+    margin-bottom: 0.5em;
+}
+.service-button h3 {
+    font-size: 1.2em;
+    color: #0a296b;
+    margin-bottom: 0.5em;
+}
+.service-button p {
+    font-size: 1em;
+    color: #555;
+    text-align: center;
+}
+
+/* Estilos para la sección "mi loto" */
+.about-us {
+    background-color: #fff;
+    padding: 4rem 2rem;
+    text-align: center;
+    max-width: 1200px;
+    margin: 2rem auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-container {
+    display: flex;
+    flex-direction: row-reverse; /* Esto invierte el orden para poner imagen a la derecha */
+    align-items: flex-start;
+    gap: 3rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.about-container {
+    max-width: 200px;
+    margin: 0 auto;
+}
+
+.about-section {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+.about-us h1 {
+    font-size: 3.5rem;
+    color: #287be9;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.about-us h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 3rem;
+    font-style: italic;
+}
+
+.about-section h3 {
+    font-size: 1.5rem;
+    color: #0a296b;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #87CEEB;
+    padding-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.about-section p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-left: 1rem;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-content {
+    flex: 1;
+    text-align: left; /* Asegura que el texto interno esté alineado a la izquierda */
+}
+
+.about-us h1 {
+    font-size: 3.5rem;
+    color: #287be9;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    text-align: left; /* Alineación izquierda para el título */
+}
+
+.about-us h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 2rem;
+    font-style: italic;
+    text-align: left; /* Alineación izquierda para el subtítulo */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para el título */
+}
+
+.about-section {
+    margin-bottom: 2rem;
+}
+
+.about-section h3 {
+    font-size: 1.5rem;
+    color: #0a296b;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #87CEEB;
+    padding-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.about-use p {
+    justify-content: center;
+    text-align: center; /* Centra el título horizontalmente */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para el título */
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Estilos base */
+.about-us {
+    background-color: #fff;
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 2rem auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 3rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Estilos de texto de mi loto*/
+.about-content {
+    flex: 1;
+    text-align: left;
+}
+
+.about-us h1 {
+    font-size: 3.5rem;
+    color: #0d0d0e;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.about-us h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.about-section {
+    margin-bottom: 2rem;
+}
+
+.about-section h3 {
+    font-size: 1.5rem;
+    color: #0a296b;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #87CEEB;
+    padding-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.about-section p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-left: 1rem;
+}
+
+/* Estilos para la sección "SOBRE NOSOTROS" */
+/* Estilos base */
+.about-use {
+    background-color: #fff;
+    padding: 2rem 8rem;
+    max-width: 1200px;
+    margin: 2rem auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.about-use h1 {
+    font-size: 2.5rem;
+    color: #0d0d0e;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    justify-content: center;
+    text-align: center; /* Centra el título horizontalmente */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para el título */
+}
+.about-use h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-style: italic;
+}
+.about-use p {
+    justify-content: center;
+    text-align: center; /* Centra el título horizontalmente */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para el título */
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Estilos de imagen */
+.about-image {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-image img {
+    width: 110%;
+    max-width: 700px;
+    align-items: center;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;/* Efecto de zoom al pasar el cursor */ 
+    cursor: pointer;/* Posicionamiento */
+    display: block;
+    margin: 0 auto; /* Centra horizontalmente */
+    margin-top: 250px; /* Ajusta este valor para moverla hacia abajo */
+    margin-right: -70px; /* Mueve la imagen más a la derecha (ajusta según se necesite) */    
+}
+.about-image img:hover {
+    transform: scale(1.09); /* Efecto de zoom al pasar el cursor */
+}
+
+/* Boutiques Section */
+/* Boutiques*/
+.boutiques-list {
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+    margin-top: 2em;
+    overflow-x: auto; /* Permite desplazamiento horizontal si hay muchas boutiques */
+    padding-bottom: 10em; /* Espacio para el scroll horizontal */
+}
+
+.boutiques-section {
+    background-color: #f9f9f9;
+    padding: 2em 1em;
+    text-align: center;
+    max-width: 1200px;
+    margin: 2em auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    font-size: 0.5em; /* Aumenta el tamaño de la fuente (puedes ajustar el valor) */
+    color: #0f0f0f; /* O el color azul claro que prefieras para los títulos */          
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 0.1em; /* Añade un espacio debajo del título para separarlo del contenido */
+    padding: 2em;
+    text-align: center; /* Centra el texto horizontalmente */
+    font-size: 1.2em; /* Aumenta el tamaño de la fuente (puedes ajustar el valor) */
+    color: #0f0f0f; /* O el color azul claro que prefieras para los títulos */
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */ 
+}
+
+.boutiques-section h1 {
+    font-size: 2.5rem;
+    color: #0d0d0e;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    justify-content: center;
+    text-align: center; /* Centra el título horizontalmente */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para el título */
+}
+.boutiques-section h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-style: italic;
+}
+.boutiques-section p {
+    justify-content: center;
+    text-align: center; /* Centra el título horizontalmente */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para el título */
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+.boutique-button {
+    background-color: #f0f8ff; /* Fondo azul muy claro */
+    border: none;
+    padding: 1em;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    min-width: 250px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.boutique-button:hover {
+    transform: scale(2.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.boutique-button img {
+    max-width: 90px;
+    margin-bottom: 0.5em;
+    border-radius: 5px;
+}
+
+
+/* Estilos para la sección de contacto (necesitarás agregar el contenido HTML) */
+.contact-us {
+    text-align: center;
+}
+
+/* Estilos para la responsividad (en responsive.css) */
+/* Aquí irán las media  para adaptar el diseño a diferentes tamaños de pantalla */
+/* Estilos para pantallas extra pequeñas (móviles pequeños, menos de 576px) - Por defecto se aplican los estilos en style.css */
+
+/* Estilos para pantallas pequeñas (móviles grandes, 576px y superior) */
+@media (min-width: 576px) {
+    .boutiques-list {
+        justify-content: flex-start; /* Alinea las boutiques a la izquierda en pantallas más grandes */
+    }
+}
+
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column; /* En móviles se apila verticalmente */
+        gap: 2rem;
+    }
+    
+    .about-image {
+        width: 100%;
+        min-width: auto;
+        order: 1; /* La imagen va primero en móviles */
+    }
+    
+    .about-content {
+        order: 2; /* El texto va después en móviles */
+    }
+    
+    .about-us h1 {
+        font-size: 2rem; /* Reduce el tamaño del título principal */
+    }
+    .about-us h2 {
+        font-size: 1.5rem; /* Reduce el tamaño del subtítulo */
+    }
+    
+    .about-section h3 {
+        font-size: 1.3rem;
+    }
+    
+    .about-section p {
+        font-size: 1rem;
+    }
+    .about-use h1 {
+        font-size: 2rem; /* Reduce el tamaño del título principal */
+    }
+    .about-use h2 {
+        font-size: 1.5rem; /* Reduce el tamaño del subtítulo */
+    }
+}
+/* Estilos generales *
+/* Estilos para pantallas medianas (tabletas, 768px y superior) */
+@media (min-width: 768px) {
+    .nav-left button, .nav-center button {
+        padding: 0.8em 1.5em; /* Aumenta el padding de los botones en tabletas */
+        font-size: 1.1em;
+    }
+
+    .hero-carousel {
+        height: 600px; /* Aumenta la altura del carrusel en tabletas */
+    }
+
+    .service-highlight {
+        flex-direction: row; /* Mantiene la imagen y el texto en fila en tabletas */
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Columnas más anchas en tabletas */
+    }
+
+    .boutiques-list {
+        justify-content: center; /* Centra las boutiques en pantallas medianas */
+    }
+}
+
+/* Estilos para pantallas grandes (desktops pequeños, 992px y superior) */
+@media (min-width: 992px) {
+    nav {
+        padding: 1em 3em; /* Mayor padding en la barra de navegación en desktops */
+    }
+
+    .nav-left button, .nav-center button {
+        font-size: 1.2em;
+    }
+
+    .hero-carousel {
+        height: 700px; /* Mayor altura del carrusel en desktops */
+    }
+
+    .service-highlight img {
+        width: 300px; /* Imagen más grande en el servicio destacado en desktops */
+        margin-right: 2em;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Columnas aún más anchas en desktops */
+    }
+
+    .boutiques-list {
+        justify-content: space-around; /* Distribuye las boutiques con espacio entre ellas en desktops */
+    }
+}
+
+/* Estilos para pantallas extra grandes (desktops grandes, 1200px y superior) */
+@media (min-width: 1200px) {
+    nav {
+        max-width: 1400px; /* Ancho máximo mayor en desktops grandes */
+        margin: 0 auto;
+    }
+
+    .hero-carousel {
+        max-width: 1400px; /* Ancho máximo del carrusel */
+        margin: 60px auto 0;
+    }
+
+    .our-services, .about-us, .boutiques-section, .contact-us {
+        max-width: 1400px; /* Ancho máximo de las secciones de contenido */
+        margin: 3em auto;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    nav {
+        flex-direction: column;
+        padding: 1em;
+    }
+    
+    .nav-right, .nav-center, .nav-left {
+        width: 100%;
+        justify-content: center;
+        margin: 0.5em 0;
+    }
+    
+    .logo-text {
+        font-size: 1.8em;
+    }
+    
+    .hero-carousel {
+        height: 60vh;
+        margin-top: 100px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-link, .login-btn, .signup-btn {
+        font-size: 0.9em;
+        min-width: 70px;
+    }
+    
+    .nav-icon {
+        height: 20px;
+        width: 20px;
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+}
+
+@media (max-width: 576px) {
+    .logo-text {
+        font-size: 1.5em;
+    }
+    
+    .mini-logo {
+        height: 2em;
+    }
+    
+    .hero-carousel {
+        height: 30vh;
+        margin-top: 180px;
+    }
+    
+    .nav-center {
+        flex-wrap: wrap;
+    }
+    
+    .nav-link {
+        min-width: 60px;
+        font-size: 0.8em;
+    }
+}
+
+/* Estilos para el footer */
+footer#contacto {
+    background-color: #0a296bcc; /* Color azul claro suave */
+    color: #f7f5f5; /* Color del texto (puedes ajustarlo) */
+    padding: 1em 0; /* Espacio vertical arriba y abajo */
+    text-align: center; /* Centra el texto horizontalmente */
+}
+
+footer#contacto h3 {
+    color: #f6f7f8; /* Un tono de azul más fuerte para el título */
+    font-size: 2em; /* Aumenta ligeramente el tamaño del título */
+    font-weight: bold;
+    margin-bottom: 1em;
+}
+
+footer#contacto p {
+    margin-bottom: 0.5em;
+    font-size: 1.3em;
+    margin-top: 1em;
+}
+
+footer#contacto p.mt-4 {
+    font-weight: normal; /* Asegurarse que el texto de derechos reservados no esté en negrita */
+    margin-top: 2.3em; /* Mayor espacio superior para el texto de los derechos reservados */
+    font-size: 0.9em;
+    color: #ece9e9af; /* Un color grisáceo para el texto de los derechos reservados */
+}
+footer#contacto a {
+    color: #f6f7f8; /* Color del enlace */
+    text-decoration: none; /* Elimina el subrayado del enlace */
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="./login.css">
+    <link rel="stylesheet" href="./responsive.css">
+    <title>MAXIMOUS BOUTIQUE LOGIN</title>
+</head>
+<body>
+       <main>
+
+    <div class="container-form register ">
+        <div class="Information">
+            <div class="info-childs">
+              <h2>¡Bienvenidos a MAXIMOUS~GROUP!</h2><br>
+              <p>Ingresa a MAXIMOUS~BOUTIQUE <br> Inicia Sesion</p>
+              <input  type="button" value="Iniciar Sesión"id="sing-in">
+        </div>
+    </div>    
+        <div class="form-information">
+            <div class="form-information-child">
+                <h2>Crear una Cuenta en MAXIMOUS</h2>
+                <div class="icons">
+                    <i class='bx bxl-google'></i>
+                    <i class='bx bx-universal-access'></i>
+                </div>
+                <p>  Usa tu Email para Registrarte </p>
+
+                <form class="form">
+                    <label >
+                        <i class='bx bx-user'></i>
+                        <input type="text" placeholder="Nombre Completo">
+                    </label>
+
+                    <label >
+                        <i class='bx bx-envelope'></i>
+                        <input type="email" placeholder="Correo electronico" >
+                    </label>
+
+                    <label >
+                        <i class='bx bx-phone-call'></i>
+                        <input type="celular" placeholder="No. Celular">
+                    </label>
+
+                    <label >
+                        <i class='bx bx-lock-alt' ></i>
+                        <input type="password" placeholder="Contraseña">
+                    </label>
+                    <input type="submit" value="Registrarse">
+                    <input type="submit" value="Volver" onclick="window.location.href='../../MPAGINA/index.html'; return false;">
+                </form>
+            </div>
+        </div>
+    </div>
+   
+    <div class="container-form login hide">
+        <div class="Information">
+            <div class="info-childs">
+              <h2>¡Bienvenido Nuevamente!</h2><br>
+              <p>Para unirte a MAXIMOUS~BOUTIQUE <br> Inicia Sesion</p>
+              <input  type="button" value="Registrarse"id="sing-up">
+        </div>
+    </div>    
+        <div class="form-information">
+            <div class="form-information-child">
+                <h2>Iniciar Sesión</h2>
+                <div class="icons">
+                    <i class='bx bxl-google'></i>
+                    <i class='bx bx-universal-access'></i>
+                </div>
+                <p> Iniciar Sesión con una Cuenta </p>
+                <form class="form">
+                    <label >
+                        <i class='bx bx-envelope'></i>
+                        <input type="email" placeholder="Correo electronico" >
+                    </label>
+                    <label >
+                        <i class='bx bx-lock-alt' ></i>
+                        <input type="password" placeholder="Contraseña">
+                    </label>
+
+                    <input type="submit" value="Iniciar Sesión">
+                    <input type="submit" value="Volver">
+                    <button type="button" onclick="window.location.href='../../index.html'"></button><br><br>
+    
+                    <a href="../RCMlogin.html" class="forgot-password-link">¿Olvidó Contraseña?</a><br>         
+                    <div class="terms">
+                        <p>Al iniciar sesión, acepta<br><a href="#">Términos de Servicio</a> y <a href="#">Política de Privacidad</a>.</p>   
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</main>
+<script src="./login.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+.main-header {
+    position: relative;
+    background-color: #fff;
+    z-index: 1000;
+    width: 100%;
+}
+/* Contenedor general del menú hamburguesa */
+.main-modules-nav {
+    display: none; /* Oculto por defecto */
+    position: absolute;
+    top: 70%; /* Altura del header para que quede debajo, BARRA DEBAJO DE LA HAMBURGUESA */
+    left: auto;/* Ajusta según tu diseño */
+    right: auto;/* No es necesario si quieres que ocupe todo el ancho */
+    width: 100%;/* Ancho completo del menú */
+    padding: 10px 0;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 999;
+}
+
+/* Cuando está activo, se muestra */
+.main-modules-nav.active {
+    display: block;
+}
+
+/* Oculta la navegación principal de módulos por defecto */
+.main-modules-nav ul {
+    display: flex; /* Esto es clave para ocultar la lista */
+    list-style: none;/* Elimina los puntos de la lista */
+    flex-direction: column; /* Para que los ítems se apilen verticalmente cuando se muestren */
+    position: absolute; /* O 'fixed', dependiendo de tu diseño */
+    top: 40;/* ajusta según la altura de tu encabezado */
+    width: 100%;/* Ajusta el ancho según sea necesario */
+    background-color: #fff; /* Un color de fondo para el menú desplegado */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    align-items: start;
+    margin: 0; /* Elimina el margen */
+    padding: 0;/* Espacio alrededor de los elementos del menú */
+    z-index: 1;
+}
+.main-modules-nav.active ul {
+ display: flex; /* O 'block', si no usas flexbox */
+ flex-direction: column;
+}
+.nav-item-module .module-link {
+ display: block;
+ padding: 5px 10px;
+ text-decoration: none;
+ color: #333;
+}
+.nav-item-module .module-link:hover {
+ background-color: #eee;
+}
+
+/* Estilos para el botón de hamburguesa */
+.hamburger-menu-toggle {
+    display: block; /* Muestra el botón de hamburguesa */
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px; /* Añade un poco de padding para que sea fácil de clickear */
+    position: relative; /* Asegúrate de que esté visible sobre otros elementos */
+    z-index: 1001; /*position: relative; /* Asegúrate de que esté visible sobre otros elementos */
+}
+
+.hamburger-menu-toggle .bar {
+    display: block;
+    width: 30px;/* Ancho de las barras de hamburguesa del icono */
+    height: 3px;
+    background-color: #333;
+    margin: 6px auto; /* Espacio entre las barras */
+    transition: all 0.3s ease-in-out;
+}
+
+
+/* Cuando el menú está activo, muestra la lista de módulos */
+.main-modules-nav.active ul {
+    display: flex; /* O 'block', si no usas flexbox */
+}
+
+.nav-item-module .module-link:hover {
+ background-color: #eee;
+}
+/* Opcional: animación del icono de hamburguesa al abrirse */
+.hamburger-menu-toggle.open .bar:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+.hamburger-menu-toggle.open .bar:nth-child(2) {
+    opacity: 0;
+}
+.hamburger-menu-toggle.open .bar:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+ /* Estilos específicos para la tabla de producción */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+    }
+
+    table th, table td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+    }
+
+    table th {
+        background-color: #f2f2f2;
+        font-weight: bold;
+    }
+
+    .btn-small {
+        padding: 5px 10px;
+        font-size: 14px;
+        margin-right: 5px;
+    }

@@ -1,0 +1,246 @@
+:root {
+    --celeste-claro: #ADD8E6;
+    --turquesa: #40E0D0;
+    --text-color: #333;
+    --hover-text-color: #00bcd4;
+    --hover-bg-color: #e0f2f7; /* Un bonito azul claro para el fondo al pasar el ratón (más suave) */
+    --submenu-bg: #fff;
+    --submenu-border: #ddd;
+    --active-line-color: #00bcd4;
+    --inactive-line-color: #ADD8E6;
+    --submenu-item-bg-hover: #f0f0f0;
+    --submenu-item-text-hover: #007bff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 1px;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    padding: 0.5em 0.5em;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+/* Estilos del Navegador Principal */
+.main-nav {
+    background-color: var(--submenu-bg);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 10%; /* Asegura que ocupe todo el ancho disponible */
+    border-top: 3px solid var(--active-line-color);
+    border-bottom: 1px solid var(--submenu-border);
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-nav > ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /* Para alinear los ítems principales horizontalmente */
+    /*justify-content: center; /* Centrar el menú en la navegación */
+}
+
+.main-nav .nav-item {
+    position: relative; /* Clave para posicionar submenús */
+    display: inline-block; /* Para que los ítems del menú principal estén en línea */
+}
+
+.main-nav .nav-linksF {
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 10px 15px; /* Mantiene un padding a la izquierda y derecha */
+    display: flex; /* Para alinear texto y flecha */
+     /*justify-content: flex-start; /* Alinea el texto a la izquierda */
+    align-items: center; /* Alinea verticalmente el texto y la flecha */
+    font-weight: bold;/* Para el menú principal */
+    text-transform: uppercase;/* Para el menú principal */
+    transition: background-color 0.3s ease, color 0.3s ease;
+    white-space: nowrap; /* Evita que el texto se rompa */
+    box-sizing: border-box;
+     /*min-width: 150px; /* Ancho mínimo para los enlaces del menú */
+     /*gap: 10px; /* Espacio entre el texto y la flecha */
+}
+
+.main-nav .nav-linksF:hover,
+.main-nav .nav-item.active > .nav-linksF { /* Estilo para el elemento activo/abierto */
+    background-color: var(--hover-bg-color);
+    color: var(--hover-text-color);
+}
+
+.heart-icon {
+    margin-right: 5px; /*El gap del flexbox se encarga de esto */
+    vertical-align: middle;
+    font-size: 1.2em;/* Puedes ajustar el tamaño del icono aquí si no es una imagen */
+    color: var(--hover-text-color);
+    /*display: flex; /* Asegura que si tiene una imagen, la alinee bien 
+    align-items: center;
+    justify-content: center;*/
+}
+
+/*  Estilos de las Flechas  */
+.arrow, .arrow-right {
+    margin-left: 8px; /* Espacio entre el texto y la flecha */
+    font-size: 0.9em;
+    color: var(--hover-text-color);
+    transition: transform 0.3s ease;
+    display: inline-block;    /* Ya no es tan crítico con display: flex en el padre */
+    /*margin-left: auto; /* <-- IMPORTANTE: Empuja la flecha al final del contenedor flex */
+    /*flex-shrink: 0; /* Asegura que la flecha no se encoja */
+}
+
+.nav-linkmax {
+    display: flex; /* Asegura que los enlaces se comporten como elementos flexibles */
+    flex-direction: column; /* Alinea los enlaces en columna */
+    align-items: center; /* Centra los enlaces horizontalmente */
+    justify-content: center; /* Centra los enlaces verticalmente */
+    gap: 0.2em; /* Espacio entre los enlaces */
+    background: none; /* Sin fondo para los enlaces */
+    padding: 0.5em 1em; /* Espacio interno para los enlaces */
+    cursor: pointer;
+    font-size: 0;
+    transition: color 0.3s ease;
+    min-width: 50px;/* Ancho mínimo para los enlaces */
+    min-height: 30px; /* Altura mínima para los enlaces */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    text-align: center; /* Centra el texto de los enlaces */
+    font-weight: bold; /* Hace que el texto sea en negrita para destacar */
+    font-family: 'Arial', sans-serif; /* Fuente sans-serif para los enlaces */
+    font-size: 1em; /* Tamaño de fuente ligeramente más grande */
+    color: #333; /* Color del texto de los enlaces */
+    /*text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    letter-spacing: 0.05em; /* Espaciado entre letras para mayor claridad */
+    position: relative; /* Necesario para el posicionamiento de los enlaces */
+    margin: 0em 0em; /* Espacio a la izquierda y derecha de los enlaces */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco semitransparente */
+    border: 1px solid rgba(0, 0, 0, 0.1); /* Borde sutil para los enlaces */
+    border-radius: 8px; /* Bordes redondeados para los enlaces */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    transition: color 0.3s ease, background-color 0.3s ease; /* Transición suave al cambiar el color y fondo */
+    box-sizing: border-box; /* Asegura que el padding y border se incluyan en el ancho total */
+    z-index: 10px; /* Asegura que los enlaces estén por encima de otros elementos */
+}
+.nav-linkmax:hover {
+    color: #87CEEB;
+    background-color: rgba(135, 206, 235, 0.2); /* Fondo azul claro semitransparente al pasar el cursor */
+    transform: scale(1.05); /* Efecto de zoom al pasar el cursor */
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada al pasar el cursor */
+}
+
+
+
+/* Flecha principal (Administración) */
+.nav-item.has-submenu.active > .dropdown-toggle .arrow {
+    transform: rotate(190deg); /* O 180deg si quieres que apunte hacia arriba */
+}
+
+/* Flechas de los submenús */
+.nav-item.has-submenu.active > .dropdown-toggle .arrow-right {
+    transform: rotate(90deg);
+}
+
+/* Estilos de Submenús*/
+.submenu {
+    display: none; /* Oculto por defecto */
+    position: absolute;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: var(--submenu-bg);
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1005; /* Asegura que esté por encima de otros elementos */
+    min-width: 200px; /* Ancho mínimo para todos los submenús */
+    border-top: 3px solid var(--active-line-color);
+}
+
+/* Submenú de primer nivel (debajo de Administración) */
+.submenu-level-1 {
+    top: 100%; /* Aparece justo debajo del elemento padre */
+    left: 0;
+    /*align-content: left; Esto es para grid, no para flex. La alineación se maneja en los .nav-linksF *//* Alinea el contenido a la izquierda */
+}
+
+/* Submenús de segundo nivel y más (aparecen a la derecha) */
+.submenu-level-2,
+.submenu-level-3 {
+    top: 0; /* Alinea con la parte superior del padre */
+    left: 100%; /* Aparece a la derecha del padre */
+    border-top: 3px solid rgba(0, 123, 255, 0.4); /* Un azul más suave */
+}
+
+.submenu li {
+    position: relative; /* Para submenús anidados */
+}
+
+.submenu .nav-linksF {
+    color: var(--text-color);
+    padding: 10px 15px;
+    width: 100%; /* Asegura que ocupe todo el ancho */
+    font-weight: normal; /* Texto normal en submenús */
+    text-transform: none; /* Sin mayúsculas en submenús */
+    display: flex;
+    justify-content: space-between; /* Alinea texto a la izquierda y flecha a la derecha */
+    align-items: center;
+    /*gap: 5px; /* Espacio entre texto y flecha */
+    transition: background-color 0.3s ease, color 0.3s ease
+}
+
+.submenu .nav-linksF:hover {
+    background-color: var(--submenu-item-bg-hover);
+    color: var(--submenu-item-text-hover);
+}
+
+/* --- Comportamiento al Hover (solo CSS para Escritorio) --- */
+@media (min-width: 768px) { /* Aplica hover solo en pantallas más grandes */
+    .nav-item.has-submenu:hover > .submenu {
+        display: block;
+    }
+}
+
+/* --- Estilos para el contenido de la página --- */
+.content {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    font-size: 2em;
+    color: #333;
+    text-align: center;
+    width: 100%; /* Asegura que el contenido ocupe todo el ancho */
+}
+
+.content-below-menu {
+    padding: 20px;
+    text-align: center;
+    background-image: url('../Image/MAXIMOUS.jpeg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%; /* Asegura que ocupe todo el ancho */
+}
+
+.content-below-menu h1 {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 15px 30px;
+    border-radius: 8px;
+    margin: 0;
+}
